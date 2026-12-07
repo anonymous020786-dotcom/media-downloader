@@ -3,12 +3,12 @@
 
 # ── Core: the download pipeline (yt-dlp + ffmpeg + httpx) ────────────────────
 fastapi>=0.165.0
-uvicorn[standard]>=0.54.0
-yt-dlp>=2026.10.26
-httpx[http2,socks]>=0.28.1
+uvicorn[standard]>=0.55.0
+yt-dlp>=2026.11.23
+httpx[http2,socks]>=0.29.0
 Pillow>=13.0.0
 beautifulsoup4>=4.15.0
-lxml>=6.1.3
+lxml>=6.2.1
 python-multipart>=0.0.34
 m3u8>=6.0.0
 aiofiles>=25.1.0
